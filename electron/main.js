@@ -94,7 +94,7 @@ function createMainWindow() {
       preload: path.join(__dirname, "preload.js")
     },
   });
-  mainWindow.loadURL("http://localhost:8000/")
+  mainWindow.loadURL(BACKEND_URL)
     .catch((err) => {
       console.error('Failed to load main window URL — is the backend running on the expected port?', err);
     });
